@@ -1,6 +1,6 @@
-# Todos (React + Vite)
+# React Todo App (React + Vite)
 
-Simple open-source todo app built with React 19, Vite, and Tailwind CSS.
+Simple open-source todo app built with React 19, Vite, and context API + Tailwind CSS.
 
 ## Requirements
 
